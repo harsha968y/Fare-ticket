@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lowest Fare Check</title>
+    <link rel="stylesheet" href="flight.css" />
+</head>
+
+<body>
+    <div class="modal">
+        <div class="modal-header">
+            <h2>Lowest Fare Check</h2>
+            <span class="close">&times;</span>
+        </div>
+
+        <!-- First Fare Card -->
+        <div class="fare-card">
+            <input type="radio" name="fare" />
+            <div class="card">
+                <div class="card-header">
+                    <span class="price">INR 5,978 <span class="per">/ Adult</span></span>
+                    <span class="brand">Thomas Cook</span>
+                </div>
+                <div class="card-body">
+                    <div class="left">
+                        <div class="logo"></div>
+                        <div class="flight-info">
+
+                            <img src="./indigo.png" alt="IndiGo Logo"
+                                style="width: 24px; height: 24px; vertical-align: middle;">
+
+                            <div>
+                                <strong>IndiGo</strong>
+                                <div class="flight-code">6E 6612</div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                    <div class="middle">
+                        <div class="time">23:00</div>
+                        <div class="duration-bar">
+                            <span class="line"></span>
+                            <span class="duration">2h 50m</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="stop">Non Stop</div>
+                    </div>
+                    <div class="right">
+                        <div class="fare-type">Regular Fare</div>
+                        <div class="class">Economy</div>
+                        <div class="arrival">01:45</div>
+                        <div class="destination">Bengaluru</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Second Fare Card (Selected) -->
+        <label class="fare-card selected">
+            <input type="radio" name="fare" checked />
+            <div class="card">
+                <div class="card-header">
+                    <span class="price selected-price">INR 7,978 <span class="per">/ Adult</span></span>
+                    <span class="brand">Thomas Cook</span>
+                </div>
+                <div class="card-body">
+                    <div class="left">
+                        <div class="logo"></div>
+                        <div class="flight-info">
+                            <img src="./indigo.png" alt="IndiGo Logo"
+                                style="width: 24px; height: 24px; vertical-align: middle;">
+                            <div>
+                                <strong>IndiGo</strong>
+                                <div class="flight-code">6E 6612</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middle">
+                        <div class="time">23:00</div>
+                        <div class="duration-bar">
+                            <span class="line"></span>
+                            <span class="duration">2h 50m</span>
+                            <span class="line"></span>
+                        </div>
+                        <div class="stop">Non Stop</div>
+                    </div>
+                    <div class="right">
+                        <div class="fare-type">Regular Fare</div>
+                        <div class="class">Economy</div>
+                        <div class="arrival">01:45</div>
+                        <div class="destination">Bengaluru</div>
+                    </div>
+                </div>
+            </div>
+        </label>
+
+        <div class="warning">
+            ⚠️ This is your current selection. Please click on Keep my choice if you don’t want to choose a cheaper
+            flight.
+        </div>
+
+        <div class="button-group">
+            <button class="btn-outline">Keep my Choice</button>
+            <button class="btn-fill">Select</button>
+        </div>
+    </div>
+</body>
+
+</html>
